@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es-PY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#080810">
+<title>Encarnación Rock · Escenario principal en 3D</title>
+<meta name="description" content="Volá por el escenario principal de Encarnación Rock en la Costanera San José. Una simulación interactiva con cámara libre, luces y fuegos artificiales.">
+<meta property="og:title" content="Encarnación Rock · Escenario principal en 3D">
+<meta property="og:description" content="Mové la cámara y recorré el concierto en tiempo real.">
+<meta property="og:image" content="https://degs03.github.io/encarnacion-rock/3d/escenario.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Escenario de Encarnación Rock con el público y los fuegos sobre la Costanera">
+<meta property="og:url" content="https://degs03.github.io/encarnacion-rock/3d/">
+<link rel="icon" href="./assets/pua.svg" type="image/svg+xml">
+<link rel="preload" href="./assets/Archivo-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="./style.css?v=1">
+</head>
+<body>
+<main id="scene">
+<canvas id="view" aria-label="Concierto en 3D en la Costanera San José" tabindex="0"></canvas>
+<div id="edges"></div>
+<header>
+<img class="brand" draggable="false" src="./assets/logo.png" alt="Encarnación Rock">
+<nav aria-label="Opciones">
+<button id="pilot" title="Pilotar en primera persona" aria-label="Pilotar en primera persona" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m3 10.5 18-7-7 17-2.8-7.2L3 10.5Z"/><path d="m11.2 13.3 9.8-9.8"/></svg></button>
+<button id="guide" title="Cómo moverte" aria-label="Cómo moverte"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3.01 3.01 0 1 1 4.4 2.7c-1.1.5-1.4.9-1.4 2.1M12 17h.01"/></svg></button>
+<button id="music" title="Activar sonido" aria-label="Activar sonido" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 10v4m4-7v10m5-14v18m5-15v12m4-9v6"/><path class="mute" d="m2 2 20 20" stroke="#10121b" stroke-width="5"/><path class="mute" d="m2 2 20 20"/></svg></button>
+<button id="full" title="Pantalla completa" aria-label="Pantalla completa"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></svg></button>
+</nav>
+</header>
+<div id="info"><div class="location"><span></span>Costanera San José</div><h1>Escenario principal</h1></div>
+<section class="transport" aria-label="Recorrido">
+<button id="tour" aria-pressed="false"><svg viewBox="0 0 24 24"><path class="play" d="M6 3.7v16.6L20 12Z" fill="currentColor"/><path class="pause" d="M8 5v14M16 5v14" stroke-width="4"/></svg><span>Vuelo</span></button>
+<button id="fire" title="Lanzar una salva"><svg viewBox="0 0 24 24"><path d="m12 2 0 4m-7-1 3 3m-6 4h4m-1 7 3-3m4 2v4m4-6 3 3m-1-7h4m-6-4 3-3"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>Fuegos</button>
+</section>
+<div id="controls" role="group" aria-label="Cámara">
+<button id="home" title="Vista inicial" aria-label="Vista inicial"><svg viewBox="0 0 24 24"><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/><circle cx="12" cy="12" r="7.6"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg></button>
+<div class="zoom"><button id="minus" title="Alejar" aria-label="Alejar"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+<button id="plus" title="Acercar" aria-label="Acercar"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button></div>
+</div>
+<div id="flightpad" hidden><div id="stick" aria-label="Mover la cámara"><i></i></div>
+<div class="lift"><button aria-label="Subir" title="Subir" id="up"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg></button><button aria-label="Bajar" title="Bajar" id="down"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button></div></div>
+<div id="hint" aria-live="polite"></div>
+<dialog id="help"><form method="dialog"><button aria-label="Cerrar" title="Cerrar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form>
+<div class="location"><span></span>Encarnación Rock</div><h2>Cámara libre</h2>
+<dl>
+<dt>Girar</dt><dd>Arrastrá con un dedo o con el mouse.</dd>
+<dt>Moverte</dt><dd>Deslizá dos dedos juntos o arrastrá con el botón derecho.</dd>
+<dt>Acercarte</dt><dd>Separá dos dedos o usá la rueda del mouse.</dd>
+<dt>Enfocar</dt><dd>Tocá dos veces un punto del predio.</dd>
+<dt>Pilotar</dt><dd>Tocá la flecha de arriba para mirar alrededor. Usá la palanca para avanzar y los dos botones para cambiar de altura.</dd>
+<dt>Teclado</dt><dd>W A S D para volar, Q y E para bajar y subir. P cambia de cámara y R vuelve al inicio.</dd>
+</dl>
+<p>Activá «Vuelo» para iniciar el recorrido automático. Al tocar la escena recuperás el control.</p>
+<div class="foot"><a href="../">Mapa del festival</a><a href="./creditos.txt" target="_blank" rel="noopener">Créditos</a></div>
+</dialog>
+<a id="osm" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>
+<div id="loading"><div class="inside">
+<img src="./assets/logo.png" alt="Encarnación Rock">
+<div class="track"><i id="bar"></i></div>
+<div id="message" role="status">Preparando el escenario</div>
+<div id="retry" hidden><button onclick="location.reload()">Reintentar</button><a href="../">Abrir el mapa</a></div>
+</div></div>
+<noscript>Necesitás JavaScript para explorar el escenario.</noscript>
+</main>
+<script src="./show.js?v=1" defer onerror="document.getElementById('message').textContent='No se pudo cargar la escena';document.getElementById('retry').hidden=false"></script>
+</body></html>

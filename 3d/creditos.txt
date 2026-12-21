@@ -1,0 +1,27 @@
+ENCARNACIÓN ROCK
+Escenario principal · Costanera San José · Encarnación, Paraguay
+
+Visualización de la propuesta del festival. La disposición de los elementos y
+el público representan la maqueta del evento. Las figuras de la escena no
+indican el aforo autorizado.
+
+Escenario, gráfica y animaciones adaptados de la producción 3D de Encarnación Rock.
+Modelos de personas de Mint y Grab3D, CC0. Fuentes en assets/modelos.txt.
+
+Cartografía © OpenStreetMap contributors, ODbL
+https://www.openstreetmap.org/copyright
+
+Cielo derivado de Solitude Night, Andreas Mischok, Poly Haven, CC0
+https://polyhaven.com/a/solitude_night
+Pasto derivado de Grass Ground, Poly Haven, CC0
+https://polyhaven.com/a/grass_ground
+
+Música del escenario principal
+Tan Biónica · Ciudad Mágica (en vivo en River Plate).
+Fragmento de la banda sonora de la maqueta. Los derechos musicales
+corresponden a sus respectivos titulares.
+
+Archivo y Chivo Mono · Omnibus-Type, SIL Open Font License 1.1
+assets/ofl.txt
+Three.js · MIT · assets/three.txt
+fflate · MIT · assets/fflate.txt

@@ -1,6 +1,6 @@
 'use strict'
 const mediaFiles={"01":"media/01.mp4","02":"media/02.mp4","03":"media/03.mp4","04":"media/04.mp4","05":"media/05.mp4","06":"media/06.mp4","07":"media/07.mp4","b1_0":"media/b1_0.webp","b1_1":"media/b1_1.webp","b1_2":"media/b1_2.webp","b1_3":"media/b1_3.webp","b2_0":"media/b2_0.webp","b2_1":"media/b2_1.webp","b3_0":"media/b3_0.webp","b3_1":"media/b3_1.webp","b3_2":"media/b3_2.webp","b3_3":"media/b3_3.webp","b4_0":"media/b4_0.webp","b4_1":"media/b4_1.webp","b4_2":"media/b4_2.webp","b4_3":"media/b4_3.webp","b5_0":"media/b5_0.webp","b5_1":"media/b5_1.webp","b5_2":"media/b5_2.webp","b5_3":"media/b5_3.webp","b6_0":"media/b6_0.webp","b6_1":"media/b6_1.webp","b6_2":"media/b6_2.webp","b6_3":"media/b6_3.webp","b7_0":"media/b7_0.webp","b7_1":"media/b7_1.webp","b7_2":"media/b7_2.webp","b7_3":"media/b7_3.webp","r01":"media/r01.mp4","r03":"media/r03.mp4","r04":"media/r04.mp4","r05":"media/r05.mp4","r06":"media/r06.mp4","r07":"media/r07.mp4","t0_00":"media/t0_00.webp","t0_01":"media/t0_01.webp","t0_02":"media/t0_02.webp","t0_03":"media/t0_03.webp","t0_04":"media/t0_04.webp","t0_05":"media/t0_05.webp","t0_06":"media/t0_06.webp","t0_07":"media/t0_07.webp","t0_08":"media/t0_08.webp","t0_09":"media/t0_09.webp","t0_10":"media/t0_10.webp","t0_11":"media/t0_11.webp","t0_12":"media/t0_12.webp","t0_13":"media/t0_13.webp","t0_14":"media/t0_14.webp","t1_00":"media/t1_00.webp","t1_01":"media/t1_01.webp","t1_02":"media/t1_02.webp","t1_03":"media/t1_03.webp","t1_04":"media/t1_04.webp","t1_05":"media/t1_05.webp","t1_06":"media/t1_06.webp","t1_07":"media/t1_07.webp","t1_08":"media/t1_08.webp","t1_09":"media/t1_09.webp","t1_10":"media/t1_10.webp","t1_11":"media/t1_11.webp","t2_00":"media/t2_00.webp","t2_01":"media/t2_01.webp","t2_02":"media/t2_02.webp","t2_03":"media/t2_03.webp","t2_04":"media/t2_04.webp","t2_05":"media/t2_05.webp","t2_06":"media/t2_06.webp","t2_07":"media/t2_07.webp","t2_08":"media/t2_08.webp","t2_09":"media/t2_09.webp","t2_10":"media/t2_10.webp","t2_11":"media/t2_11.webp","t3_00":"media/t3_00.webp","t3_01":"media/t3_01.webp","t3_02":"media/t3_02.webp","t3_03":"media/t3_03.webp","t3_04":"media/t3_04.webp","t3_05":"media/t3_05.webp","t3_06":"media/t3_06.webp","t3_07":"media/t3_07.webp","t3_08":"media/t3_08.webp","t3_09":"media/t3_09.webp","t3_10":"media/t3_10.webp","t3_11":"media/t3_11.webp","t4_00":"media/t4_00.webp","t4_01":"media/t4_01.webp","t4_02":"media/t4_02.webp","t4_03":"media/t4_03.webp","t4_04":"media/t4_04.webp","t4_05":"media/t4_05.webp","t4_06":"media/t4_06.webp","t4_07":"media/t4_07.webp","t4_08":"media/t4_08.webp","t4_09":"media/t4_09.webp","t4_10":"media/t4_10.webp","t4_11":"media/t4_11.webp","t5_00":"media/t5_00.webp","t5_01":"media/t5_01.webp","t5_02":"media/t5_02.webp","t5_03":"media/t5_03.webp","t5_04":"media/t5_04.webp","t5_05":"media/t5_05.webp","t5_06":"media/t5_06.webp","t5_07":"media/t5_07.webp","t5_08":"media/t5_08.webp","t5_09":"media/t5_09.webp","t5_10":"media/t5_10.webp","t5_11":"media/t5_11.webp","t6_00":"media/t6_00.webp","t6_01":"media/t6_01.webp","t6_02":"media/t6_02.webp","t6_03":"media/t6_03.webp","t6_04":"media/t6_04.webp","t6_05":"media/t6_05.webp","t6_06":"media/t6_06.webp","t6_07":"media/t6_07.webp","t6_08":"media/t6_08.webp","t6_09":"media/t6_09.webp","t6_10":"media/t6_10.webp","t6_11":"media/t6_11.webp","t7_00":"media/t7_00.webp","t7_01":"media/t7_01.webp","t7_02":"media/t7_02.webp","t7_03":"media/t7_03.webp","t7_04":"media/t7_04.webp","t7_05":"media/t7_05.webp","t7_06":"media/t7_06.webp","t7_07":"media/t7_07.webp","t7_08":"media/t7_08.webp","t7_09":"media/t7_09.webp","t7_10":"media/t7_10.webp","t7_11":"media/t7_11.webp","vivo0":"media/vivo0.mp4","vivo1":"media/vivo1.mp4","vivo2":"media/vivo2.mp4","vivo3":"media/vivo3.mp4","vivo4":"media/vivo4.mp4","vivo5":"media/vivo5.mp4","vivo6":"media/vivo6.mp4","vivo7":"media/vivo7.mp4","still1":"media/still1.webp","still2":"media/still2.webp","still3":"media/still3.webp","still4":"media/still4.webp","still5":"media/still5.webp","still6":"media/still6.webp","still7":"media/still7.webp","sonido0m4a":"media/sonido0m4a.m4a","sonido0ogg":"media/sonido0ogg.ogg","sonido1m4a":"media/sonido1m4a.m4a","sonido1ogg":"media/sonido1ogg.ogg"}
-const media=name=>mediaFiles[name]
+const media=name=>mediaFiles[name]+(/^r?0[13456]$/.test(name)?'?v=48':'')
 const $=s=>document.getElementById(s)
 const scene=$('scene'),stage=$('stage'),pins=$('pins'),orbit=$('orbit'),live=$('live'),go=$('go'),back=$('back')
 
@@ -9,7 +9,7 @@ const views=[[448,314.5,-281,-17,0,-195,44],[356.5,101.5,-466,132.5,9.5,-298.5,3
 const labels=['Costanera San José','Costanera y silos','Vista general','Acceso','Feria y artesanos','Escenario B','Escenario principal','Desde el Paraná']
 const anchors=[null,[.395,.836],[.437,.303],[.408,.596],[.219,.48],[.554,.364],[.731,.465],[.766,.775]]
 const order=[6,5,4,3,1,7,2],dirs=['','rltb','rltb','lrtb','lrtb','rltb','rltb','lrtb']
-const frames=v=>v===0?90:72
+const frames=v=>v===0?180:144
 const keys=['yaw','zoom','x','y']
 const zero=()=>({yaw:0,zoom:1,x:0,y:0})
 let view=0,selected=0,phase='map',cur=zero(),goal=zero(),origin=zero(),w,h,bw,bh,unit,armed=false
@@ -119,81 +119,149 @@ function find(x,y,target){
  }
  return chosen
 }
-function request(v,n){
- const count=frames(v),j=(n%count+count)%count,k=v+'-'+j
+// Los 1.188 ángulos proceden de Unity. Solo se decodifica el entorno más cercano.
+const poolLimit = matchMedia('(pointer:coarse)').matches?9:13
+const outstanding=new Set(),retryAfter=new Map()
+const pose=(v,n)=>(n%frames(v)+frames(v))%frames(v)
+const pathFor=(v,j)=>!j?(v?media('still'+v)+'?v=48':$('poster').src):
+ 'angulo/'+v+'/'+(j%2?'p':'')+Math.floor(j/2)+'.webp?v=48'
+const conserve=!!navigator.connection?.saveData
+let sweep=0,heading=0,velocity=0,displayYaw=0,displayTime=0,sweepTime=0,coastTimer=0
+let lastAnchor=-1,moveSign=0,latency=70
+function request(v,n,urgency='high'){
+ const j=pose(v,n),k=v+'-'+j
  if(cache.has(k)){
-  const hit=cache.get(k);cache.delete(k);cache.set(k,hit);return hit
- }
- if(cache.size>=5)cache.delete(cache.keys().next().value)
- const img=new Image(),e={img,v,j,angle:j*360/count,ready:false}
- img.decoding='async';img.draggable=false;img.alt=''
- img.onload=async()=>{
-  try{await img.decode()}catch{}
-  e.ready=true
-  if(v===view&&Math.abs(wrap(cur.yaw-e.angle))<3){dirty=true;wake()}
- }
- img.onerror=()=>cache.delete(k)
- img.src=j?'angulo/'+v+'/'+j+'.webp':v===0?$('poster').src:media('still'+v)
- cache.set(k,e);return e
-}
-// Durante los giros cada tira contiene seis poses exactas. Se mantiene una sola órbita ligera en memoria.
-const motion=document.createElement('canvas'),ctx=motion.getContext('2d',{alpha:false})
-motion.width=640;motion.height=360
-let stripId=-1,tiles=[]
-const atlases=new Map()
-function warm(v){
- if(!atlases.has(v))atlases.set(v,[])
- const list=atlases.get(v)
- atlases.delete(v);atlases.set(v,list)
- if(atlases.size>2)atlases.delete(atlases.keys().next().value)
- stripId=v;tiles=list
- tile(v,0);tile(v,-1)
-}
-function tile(v,n){
- const list=atlases.get(v),N=frames(v)/6,j=(n%N+N)%N
- if(!list||list[j]||list['wait'+j])return
- const img=new Image()
- list['wait'+j]=true
- img.decoding='async'
- img.onload=async()=>{
-  try{await img.decode()}catch{}
-  list[j]=img
-  if(view===v){dirty=true;wake()}
- }
- img.onerror=()=>{list['wait'+j]=false}
- img.src=media('t'+v+'_'+String(j).padStart(2,'0'))
-}
-function quick(v,j){
- if(stripId!==v)return
- const k=Math.floor(j/6)
- tile(v,k);tile(v,k+(j%6>=3?1:-1))
- const img=tiles[k]
- if(!img)return
- ctx.drawImage(img,j%3*640,Math.floor(j%6/3)*360,640,360,0,0,640,360)
- return {v,j,img:motion,angle:j*360/frames(v)}
-}
-let previousKey='',detailTimer
-function drawAngle(){
- const count=frames(view),j=(Math.round(cur.yaw*count/360)%count+count)%count,key=view+'-'+j
- const full=cache.get(key)
- let best=full?.ready?full:null
- if(!best&&shot?.j===j&&shot.v===view)best=shot
- if(!best)best=quick(view,j)
- if(key!==previousKey){
-  clearTimeout(detailTimer)
-  if(j===0)request(view,0)
-  else{
-   const v=view
-   detailTimer=setTimeout(()=>{if(view===v&&previousKey===key&&['map','hold'].includes(phase))request(v,j)},150)
+  const hit=cache.get(k)
+  if(urgency==='high'){
+   cache.delete(k);cache.set(k,hit)
+   if(!hit.ready)hit.img.fetchPriority='high'
   }
-  previousKey=key
+  return hit
  }
- if(!best&&shot?.v===view)best=shot
- if(best){
-  if(best!==shot){if(orbit.firstChild!==best.img)orbit.replaceChildren(best.img);shot=best}
-  shot.img.style.transform=project(clamp(wrap(cur.yaw-shot.angle),-4,4))
+ if((retryAfter.get(k)||0)>performance.now()||urgency!=='high'&&outstanding.size>=5)return null
+ const img=new Image(),e={img,v,j,angle:j*360/frames(v),ready:false}
+ img.decoding='async';img.draggable=false;img.alt='';img.fetchPriority=urgency
+ cache.set(k,e);outstanding.add(k)
+ const launch=performance.now()
+ img.onload=async()=>{
+  try{await img.decode()}catch{}
+  outstanding.delete(k)
+  if(!img.naturalWidth||cache.get(k)!==e)return
+  e.ready=true
+  latency=latency*.7+Math.min(1100,performance.now()-launch)*.3
+  trimPool()
+  dirty=true;wake()
+ }
+ img.onerror=()=>{
+  outstanding.delete(k);cache.delete(k)
+  retryAfter.set(k,performance.now()+3000)
+  dirty=true;wake();setTimeout(()=>{if(v===view){dirty=true;wake()}},3100)
+ }
+ img.src=pathFor(v,j)
+ return e
+}
+function trimPool(){
+ if(cache.size<=poolLimit)return
+ // Conservamos el cuadro visible y las imágenes útiles en el sentido del giro.
+ const weight=e=>{
+  if(e===shot||!e.ready)return -1000
+  if(e.v!==view)return selected===e.v&&e.j===0?-100:500
+  if(e.j===0&&Math.abs(wrap(cur.yaw))<14)return -100
+  const d=wrap(e.angle-displayYaw)
+  return Math.abs(d)+(d*moveSign<0?4:0)
+ }
+ const order=Array.from(cache.entries()).sort((a,b)=>weight(b[1])-weight(a[1]))
+ for(const [k,e] of order){
+  if(cache.size<=poolLimit||weight(e)<0)break
+  cache.delete(k)
  }
 }
+function warm(v){
+ request(v,0)
+ if(v!==view||conserve)return
+ for(const j of [1,-1,5,-5])request(v,j,'low')
+}
+function planYaw(now,step){
+ const diff=wrap(cur.yaw-sweep),dt=clamp(now-sweepTime,6,70)
+ sweep=cur.yaw;sweepTime=now
+ velocity=.63*velocity+.37*Math.abs(diff)*1000/dt
+ const gap=wrap(cur.yaw-displayYaw),drag=wrap(goal.yaw-displayYaw)
+ const sign=Math.sign(Math.abs(gap)>.03?gap:diff)
+ const moving=sign&&(Math.abs(gap)>.28||Math.abs(diff)>.05)
+ const target=Math.round(cur.yaw/step)
+ moveSign=moving?sign:0
+ if(moving){
+  clearTimeout(coastTimer);lastAnchor=-1
+  const slow=latency>195||conserve
+  const rapid=Math.max(Math.abs(gap),Math.abs(drag))>6||velocity>55
+  const stride=rapid?(slow?(view?5:6):(view?3:4)):velocity>25?2:1
+  const top=slow?2:3
+  if(!captured.size&&Math.abs(drag)<=stride*step*1.05){
+   request(view,Math.round(goal.yaw/step))
+   return
+  }
+  const first=Math.floor(sign*displayYaw/step/stride+.12)+1
+  for(let i=0;i<top;i++){
+   if(outstanding.size>=top)break
+   const next=sign*(first+i)*stride
+   if(Math.abs(wrap(next*step-displayYaw))>Math.max(Math.abs(gap),Math.abs(drag))+(captured.size||anim?stride*step*1.48:1.2))break
+   request(view,next,i?'auto':'high')
+  }
+  if(Math.abs(gap)<=step*1.25&&Math.abs(diff)<.18&&Math.abs(drag)<step*.75)request(view,target)
+ }else{
+  request(view,target)
+  if(!conserve&&lastAnchor!==target){
+   lastAnchor=target
+   clearTimeout(coastTimer)
+   const v=view
+   coastTimer=setTimeout(()=>{
+    if(v!==view||moveSign||phase==='fly'||phase==='return')return
+    for(const q of [1,-1,5,-5])request(v,target+q,'low')
+   },260)
+  }
+ }
+}
+function nearest(yaw){
+ let best=shot?.v===view?shot:null
+ let dist=best?Math.abs(wrap(yaw-best.angle)):Infinity
+ for(const e of cache.values()){
+  if(e.v!==view||!e.ready)continue
+  const d=Math.abs(wrap(yaw-e.angle))
+  if(d+.001<dist){dist=d;best=e}
+ }
+ return best
+}
+function drawAngle(){
+ const now=performance.now(),step=360/frames(view),elapsed=clamp(now-displayTime,1,34)
+ displayTime=now
+ planYaw(now,step)
+ const gap=wrap(cur.yaw-displayYaw)
+ const budget=Math.min(3.2,elapsed*(captured.size ? .145 : .164))
+ const dir=Math.sign(gap),limit=view?6.4:6.1
+ let best=nearest(displayYaw)
+ if(!best)return
+ // Sólo avanzar hacia el destino. Si la red demora, la cámara frena hasta que llega la toma siguiente.
+ let reach=dir*wrap(best.angle-displayYaw)
+ for(const e of cache.values()){
+  if(e.v!==view||!e.ready)continue
+  const d=dir*wrap(e.angle-displayYaw)
+  if(d>reach&&d<=2*limit+.5)reach=d
+ }
+ if(Math.abs(gap)>.001){
+  const room=Math.max(0,reach+limit)
+  displayYaw+=dir*Math.min(Math.abs(gap),budget,room,Math.max(.06,room*elapsed/61))
+  if(room<1.4&&outstanding.size===0){
+   request(view,Math.round((displayYaw+dir*Math.min(limit,Math.abs(gap)))/step))
+  }
+ }
+ best=nearest(displayYaw)
+ if(best!==shot){if(orbit.firstChild!==best.img)orbit.replaceChildren(best.img);shot=best}
+ const residual=wrap(displayYaw-shot.angle)
+ shot.img.style.transform=project(clamp(residual,-9,9))
+ if(Math.abs(wrap(cur.yaw-displayYaw))>.002&&Math.abs(displayYaw-heading)>.0001){dirty=true;wake()}
+ heading=displayYaw
+}
+
 function bounds(c){
  c.zoom=clamp(c.zoom,1,3.2)
  let m=Math.max(0,(bw*c.zoom-w)/2),n=Math.max(0,(bh*c.zoom-h)/2)
@@ -202,18 +270,24 @@ function bounds(c){
 function render(){
  bounds(cur)
  const enabled=phase!=='fly'&&phase!=='return'
- const yaw=wrap(cur.yaw)
  if(enabled)drawAngle()
- const correction=enabled&&shot?.v===view?Math.abs(clamp(wrap(yaw-shot.angle),-5,5)):0
- const crop=enabled?1+.055*Math.min(1,Math.abs(yaw)/6)+Math.max(0,correction-2.5)*.023:1
+ const yaw=wrap(enabled?displayYaw:cur.yaw)
+ scene.classList.toggle('turning',enabled&&Math.abs(yaw)>.05)
+ const crop=enabled?1+.067*Math.min(1,Math.abs(yaw)/21):1
  const z=cur.zoom*crop
  stage.style.transform='translate3d('+(cur.x-bw*z/2)+'px,'+(cur.y-bh*z/2)+'px,0) scale('+z+')'
  $('dial').style.transform='rotate('+(-yaw)+'deg)'
  scene.classList.toggle('exploring',phase==='map'&&(Math.abs(yaw)>3||z>1.06))
- if(phase==='map'){const tmp=cur.zoom,y0=cur.yaw;cur.zoom=z;if(shot?.v===view)cur.yaw=shot.angle+clamp(wrap(yaw-shot.angle),-4,4);layout();cur.zoom=tmp;cur.yaw=y0}
+ if(phase==='map'){const tmp=cur.zoom,y0=cur.yaw;cur.zoom=z;cur.yaw=displayYaw;layout();cur.zoom=tmp;cur.yaw=y0}
  if(enabled&&live.dataset.view===String(view)){
   const show=Math.abs(yaw)<.05
-  if(!show&&(!live.paused||live.classList.contains('visible'))){live.classList.remove('visible');live.pause()}
+  if(!show&&(!live.paused||live.classList.contains('visible'))){
+   live.classList.remove('visible');live.pause()
+   if(latency>195&&live.readyState>0&&live.buffered.length&&live.duration-live.buffered.end(live.buffered.length-1)>.6){
+    live.removeAttribute('src');live.load()
+   }
+  }
+  if(show&&!live.hasAttribute('src')){landscape(view);return}
   if(show&&live.paused&&!live.error&&!document.hidden){live.play().catch(()=>{})}
  }
 }
@@ -227,7 +301,10 @@ function tick(time){
   const t=clamp((time-anim.start)/anim.duration,0,1),s=t*t*(3-2*t)
   for(const k of keys)cur[k]=anim.from[k]+(anim.to[k]-anim.from[k])*s
   dirty=true;working=true
-  if(t===1){done=anim.then;anim=null}
+  if(t===1){
+   if(anim.then&&Math.abs(wrap(cur.yaw-displayYaw))>.4&&time-anim.start<anim.duration+1200)working=true
+   else{done=anim.then;anim=null}
+  }
  }else{
   const speed=1-Math.exp(-dt/(captured.size?43:97))
   for(const k of keys){
@@ -246,6 +323,7 @@ function tick(time){
  if(working)wake()
 }
 function move(c,then){
+ if(then)request(view,Math.round(c.yaw*frames(view)/360))
  const to={...c,yaw:cur.yaw+wrap(c.yaw-cur.yaw)}
  const dist=Math.abs(cur.yaw-to.yaw),different=dist>.01||Math.abs(cur.zoom-to.zoom)>.001||Math.hypot(cur.x-to.x,cur.y-to.y)>.5
  goal=to;anim=null
@@ -325,15 +403,15 @@ function landscape(v){
 function orbitStart(v){
  view=v;goal=zero();cur=zero();anim=null
  const e=request(v,0)
- if(e.ready){shot=e;orbit.replaceChildren(e.img);e.img.style.transform='none'}
- previousKey='';dirty=true
+ if(e?.ready){shot=e;orbit.replaceChildren(e.img);e.img.style.transform='none'}
+ sweep=heading=displayYaw=displayTime=sweepTime=velocity=moveSign=0;lastAnchor=-1;dirty=true;warm(v)
 }
 // El plano fijo coincide con el primer cuadro. Una disolvencia oculta el empalme de los fuegos.
 live.addEventListener('timeupdate',()=>{
  if(!live.paused&&live.duration>0)live.style.opacity=live.duration-live.currentTime<.43?'0':''
 })
 live.addEventListener('loadstart',()=>{live.style.opacity=''})
-const arrival=()=>({...zero(),zoom:(h>w*1.2?[1,1.48,1.34,1.48,1.32,1.47,1.46,1.33]:[1,1.13,1.34,1.18,1.14,1.15,1.14,1.11])[selected]})
+const arrival=()=>({...zero(),zoom:(h>w*1.2?[1,1.27,1.21,1.27,1.20,1.28,1.28,1.2]:[1,1.07,1.22,1.10,1.08,1.09,1.08,1.06])[selected]})
 const ease=t=>.5-.5*Math.cos(Math.PI*clamp(t,0,1))
 const secondsOut=()=>selected===2?3:5.5
 const secondsIn=()=>selected===2?3:3.5
@@ -413,14 +491,21 @@ function beginLeg(inbound,start){
    if(!active())return
    s.mode=fmt;s.stamp=performance.now()
    scene.classList.remove('waiting')
-   if(!inbound&&selected!==2&&!navigator.connection?.saveData)source('r0'+selected)
+   if(!inbound&&selected!==2&&!conserve&&latency<180&&(!navigator.connection||navigator.connection.downlink>=8)){
+    setTimeout(()=>{if(active())source('r0'+selected)},2250)
+   }
    stripCanvas.classList.remove('visible');show(el);warm(inbound?0:selected);wake()
   }
   el.onended=()=>{if(active())(inbound?home:visit)()}
   el.onloadedmetadata=()=>{
    if(!active())return
    if(seek>.001)el.currentTime=Math.min(el.duration-.02,seek)
-   el.play().catch(()=>{if(active())attempt()})
+   el.play().catch(err=>{
+    if(!active())return
+    if(err.name!=='NotAllowedError'){attempt();return}
+    s.mode='seek';s.stamp=performance.now()
+    scene.classList.remove('waiting');show(el);wake()
+   })
   }
   setTimeout(()=>{if(active()&&s.mode==='load')scene.classList.add('waiting')},450)
   const stream=url=>{
@@ -428,7 +513,7 @@ function beginLeg(inbound,start){
    s.stamp=performance.now()
    el.preload='auto';el.src=url;el.load()
   }
-  if(!inbound&&selected!==2)stream(media(name))
+  if(!inbound||selected===2||!cineCache.has(name))stream(media(name))
   else source(name).then(stream)
  }
  s.retry=attempt
@@ -486,14 +571,21 @@ function updateFlight(t){
  let portion=0
  const s=leg
  if(s){
-  if(s.mode==='frames')stripFrame(s,t)
+  if(s.mode==='seek'){
+   if(!s.el.seeking&&s.el.readyState>=2){
+    const step=clamp(t-s.stamp,0,85)/(1000*s.duration)
+    s.p=clamp(s.p+(s.inbound?-step:step),0,1)
+    s.stamp=t
+    s.el.currentTime=Math.min(s.el.duration-.01,s.base+(s.inbound?1-s.p:s.p)*s.duration)
+   }else if(t-s.stamp>12000){s.retry();return}
+  }else if(s.mode==='frames')stripFrame(s,t)
   else{
    if(s.mode!=='load'&&!s.el.seeking&&s.el.readyState>=2){
     const q=clamp((s.el.currentTime-s.base)/s.duration,0,1)
     const current=s.inbound?1-q:q
     if(Math.abs(s.p-current)>.00001){s.p=current;s.stamp=t}
    }
-   if(t-s.stamp>(s.mode==="load"?8700:4500)&&!document.hidden){s.retry();return}
+   if(t-s.stamp>(s.mode==="load"?22000:15000)&&!document.hidden){s.retry();return}
   }
   portion=s.p
   // El mismo encuadre en la llegada y la partida permite invertir el vuelo a mitad del trayecto.
@@ -545,7 +637,7 @@ scene.onpointerdown=e=>{
  captured.set(e.pointerId,{x:e.clientX,y:e.clientY})
  scene.setPointerCapture(e.pointerId)
  if(captured.size===1){
-  moved=false;finger={x:e.clientX,y:e.clientY,hit:find(e.clientX,e.clientY,e.target),time:performance.now(),pan:e.button===2||e.shiftKey,phase}
+  moved=false;finger={gain:(conserve||latency>215)?.60:latency>120?.83:1,x:e.clientX,y:e.clientY,hit:find(e.clientX,e.clientY,e.target),time:performance.now(),pan:e.button===2||e.shiftKey,phase}
  }else{pinch=gap();moved=true}
 }
 scene.onpointermove=e=>{
@@ -566,7 +658,7 @@ scene.onpointermove=e=>{
   pinch=d;goal.x+=dx/2;goal.y+=dy/2
  }else{
   if(finger.pan)goal.x+=dx
-  else goal.yaw-=dx*clamp(205/w,.105,.38)/Math.sqrt(goal.zoom)
+  else goal.yaw-=dx*finger.gain*clamp(175/w,.09,.30)/Math.sqrt(goal.zoom)
   goal.y+=dy
  }
  bounds(goal);wake()

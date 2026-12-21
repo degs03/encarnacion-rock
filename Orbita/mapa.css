@@ -20,7 +20,9 @@ main:after{z-index:2;background:linear-gradient(to bottom,#02050ccf,rgba(3,6,12,
 #stage video{object-fit:cover;opacity:0;transition:opacity .19s}
 #stage video.visible{opacity:1}
 #orbit img,#orbit canvas{position:absolute;inset:0;width:100%;height:100%;transform-origin:0 0;will-change:transform}
-#stage{filter:contrast(1.06) saturate(1.08)}
+#scene.turning #live{transition:none;opacity:0!important}
+#scene.turning #poster{visibility:hidden}
+#stage img{image-rendering:auto}
 #pins{position:absolute;inset:0;z-index:3;pointer-events:none;transition:opacity .32s}
 .away #pins{opacity:0;pointer-events:none}
 .mark{position:absolute;left:0;top:0;width:var(--size);height:calc(var(--size)*1.46);margin:calc(var(--size)*-1.46) 0 0 calc(var(--size)*-.5);display:flex;align-items:center;flex-direction:column;pointer-events:auto;transition:opacity .2s;outline-offset:0;will-change:transform}

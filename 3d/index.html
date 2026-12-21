@@ -8,14 +8,14 @@
 <meta name="description" content="Volá por los escenarios, la feria y la Costanera de Encarnación Rock junto al Paraná. Una simulación interactiva con cámara libre, luces y fuegos artificiales.">
 <meta property="og:title" content="Encarnación Rock · Festival en 3D">
 <meta property="og:description" content="Tocá las púas para volar a cada sector de la Costanera San José y recorré el concierto en tiempo real.">
-<meta property="og:image" content="https://degs03.github.io/encarnacion-rock/3d/festival.jpg?v=53">
+<meta property="og:image" content="https://degs03.github.io/encarnacion-rock/3d/festival.jpg?v=55">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta property="og:image:alt" content="Vista aérea del festival con nueve púas para visitar los sectores de Encarnación Rock">
 <meta property="og:url" content="https://degs03.github.io/encarnacion-rock/3d/">
 <link rel="icon" href="./assets/pua.svg" type="image/svg+xml">
 <link rel="preload" href="./assets/Archivo-Bold.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="./style.css?v=53">
+<link rel="stylesheet" href="./style.css?v=55">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -71,7 +71,7 @@
 <button id="fire" title="Lanzar una salva"><svg viewBox="0 0 24 24"><path d="m12 2 0 4m-7-1 3 3m-6 4h4m-1 7 3-3m4 2v4m4-6 3 3m-1-7h4m-6-4 3-3"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>Fuegos</button>
 </section>
 <div id="controls" role="group" aria-label="Cámara">
-<button id="home" title="Volver al mapa (R)" aria-label="Volver al mapa"><svg viewBox="0 0 24 24"><path d="M2 5l6-2.5 8 3 6-2.5v16l-6 2.5-8-3L2 21ZM8 2.5v16m8-13v16"/></svg><span>Mapa</span></button>
+<button id="home" title="Volver al mapa (R)" aria-label="Volver al mapa"><svg viewBox="0 0 24 24"><path d="M2 5l6-2.5 8 3 6-2.5v16l-6 2.5-8-3L2 21ZM8 2.5v16m8-13v16"/></svg><svg class="retorno" viewBox="0 0 64 68" aria-hidden="true"><use href="#pick" stroke="none"/><path d="M28 16 17 26l11 10m-10-10h19a8 8 0 0 1 0 16h-4" stroke="currentColor" stroke-width="4.8"/></svg><span>Mapa</span></button>
 <div class="zoom"><button id="minus" title="Alejar" aria-label="Alejar"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
 <button id="plus" title="Acercar" aria-label="Acercar"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button></div>
 </div>
@@ -81,7 +81,7 @@
 <dialog id="help"><form method="dialog"><button aria-label="Cerrar" title="Cerrar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form>
 <div class="location"><span></span>Encarnación Rock</div><h2>Cámara libre</h2>
 <dl>
-<dt>Explorar</dt><dd>Tocá una púa para volar y «Mapa» para volver. Cuando girás el mapa, los nombres se ocultan hasta que te detenés.</dd>
+<dt>Explorar</dt><dd>Tocá una púa para acercarte. Con «Mapa» podés volver incluso a mitad del vuelo.</dd>
 <dt>Girar</dt><dd>Arrastrá con un dedo o con el mouse.</dd>
 <dt>Moverte</dt><dd>Deslizá dos dedos juntos o arrastrá con el botón derecho.</dd>
 <dt>Acercarte</dt><dd>Separá dos dedos o usá la rueda del mouse.</dd>
@@ -89,17 +89,17 @@
 <dt>Pilotar</dt><dd>Tocá la flecha de arriba para mirar alrededor. Usá la palanca para avanzar y los dos botones para cambiar de altura.</dd>
 <dt>Teclado</dt><dd>W A S D para volar, Q y E para bajar y subir. P cambia de cámara y R o Esc vuelven al mapa.</dd>
 </dl>
-<p>Activá «Vuelo» para iniciar el recorrido automático. Al tocar la escena recuperás el control.</p>
-<div class="foot"><a href="../">Mapa con videos</a><a href="./creditos.txt" target="_blank" rel="noopener">Créditos</a></div>
+<p>Activá «Vuelo» para iniciar el recorrido automático. Tocá la escena para retomar el control o elegí «Fuegos» para ver el espectáculo desde el campo.</p>
+<div class="foot"><a href="./creditos.txt" target="_blank" rel="noopener">Créditos</a></div>
 </dialog>
 <a id="osm" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>
 <div id="loading"><div class="inside">
 <img src="./assets/logo.png" alt="Encarnación Rock">
 <div class="track"><i id="bar"></i></div>
 <div id="message" role="status">Preparando el festival</div>
-<div id="retry" hidden><button onclick="location.reload()">Reintentar</button><a href="../">Abrir el mapa</a></div>
+<div id="retry" hidden><button onclick="location.reload()">Reintentar</button><a href="./festival.jpg?v=55">Ver la vista aérea</a></div>
 </div></div>
 <noscript>Necesitás JavaScript para explorar el escenario.</noscript>
 </main>
-<script src="./show.js?v=53" defer onerror="document.getElementById('message').textContent='No se pudo cargar la escena';document.getElementById('retry').hidden=false"></script>
+<script src="./show.js?v=55" defer onerror="document.getElementById('message').textContent='No se pudo cargar la escena';document.getElementById('retry').hidden=false"></script>
 </body></html>

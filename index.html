@@ -2,99 +2,20 @@
 <html lang="es-PY">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#070a10">
-<meta name="description" content="Tocá las púas para recorrer los dos escenarios, la feria y la Costanera San José desde el aire.">
-<meta property="og:title" content="Encarnación Rock · Mapa interactivo">
-<meta property="og:description" content="Siete vuelos sobre la Costanera San José. Tocá una púa, girá la vista y recorré la propuesta del festival.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://degs03.github.io/encarnacion-rock/">
-<meta property="og:image" content="https://degs03.github.io/encarnacion-rock/portada.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Vista aérea nocturna del modelo de Encarnación Rock">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="robots" content="noindex,nofollow">
-<title>Encarnación Rock · Mapa de la Costanera San José</title>
-<link rel="icon" href="Marca/pua.svg" type="image/svg+xml">
-<link rel="preload" as="image" href="Orbita/o0_000.webp">
-<link rel="stylesheet" href="Orbita/mapa.css?v=48hd">
-<script defer src="Orbita/mapa.js?v=48hd"></script>
-<link rel="apple-touch-icon" href="Marca/logo.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#080810">
+<title>Encarnación Rock · Festival en 3D</title>
+<meta name="description" content="Volá por los escenarios, la feria y la Costanera de Encarnación Rock junto al Paraná. Una simulación interactiva con cámara libre, luces y fuegos artificiales.">
+<meta property="og:title" content="Encarnación Rock · Festival en 3D">
+<meta property="og:description" content="Tocá las púas para volar a cada sector de la Costanera San José y recorré el concierto en tiempo real.">
+<meta property="og:image" content="https://degs03.github.io/encarnacion-rock/3d/festival.jpg?v=55">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Vista aérea del festival con nueve púas para visitar los sectores de Encarnación Rock">
+<meta property="og:url" content="https://degs03.github.io/encarnacion-rock/3d/">
+<meta http-equiv="refresh" content="0;url=./3d/">
+<link rel="canonical" href="https://degs03.github.io/encarnacion-rock/3d/">
 </head>
-<body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-<defs>
- <linearGradient id="lacquer" x1=".26" x2=".8" y1=".04" y2="1">
-  <stop stop-color="#ff6342"/><stop offset=".23" stop-color="#fa311e"/><stop offset=".56" stop-color="#e91a0d"/><stop offset=".94" stop-color="#a20e0a"/>
- </linearGradient>
- <linearGradient id="rim" x1=".1" y1="0" x2=".55" y2=".93">
-  <stop stop-color="#fff5db"/><stop offset=".37" stop-color="#ffb79e"/><stop offset=".62" stop-color="#ff7055"/><stop offset="1" stop-color="#ff412d"/>
- </linearGradient>
- <linearGradient id="shine" x1=".25" y1="0" x2=".5" y2="1">
-  <stop stop-color="#fff" stop-opacity=".3"/><stop offset=".92" stop-color="#fff" stop-opacity="0"/>
- </linearGradient>
- <path id="outline" d="M32 3C43 3 56.8 5 58.7 13.7C61.3 25.7 49.5 48.3 37.1 60.4Q32 65.6 26.9 60.4C14.5 48.3 2.7 25.7 5.3 13.7C7.2 5 21 3 32 3Z"/>
- <g id="pick">
-  <use href="#outline" transform="translate(0 2)" fill="#751008" stroke="#380b06" stroke-width="2"/>
-  <use href="#outline" fill="url(#lacquer)" stroke="url(#rim)" stroke-width="1.7"/>
-  <use href="#outline" transform="translate(3.52 3.4) scale(.89)" fill="none" stroke="#fff2d7" stroke-opacity=".33" stroke-width="1.2"/>
-  <path d="M8.4 15Q10 6 31 5Q51 5 55 13Q30 10 10 28Q7 21 8.4 15" fill="url(#shine)"/>
-  <path d="M13 11Q20 5.8 34 6" stroke="#fff2db" stroke-linecap="round" stroke-opacity=".65" stroke-width="1.35" fill="none"/>
- </g>
- <g id="i1"><path d="M1.5 22V12a3.5 3.5 0 0 1 7 0v10m7 0V12a3.5 3.5 0 0 1 7 0v10M8.5 22V4L12 1l3.5 3v18M1.5 15h7m7 0h7M12 6v2M1 22h22"/></g>
- <g id="i2"><path d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r=".8" fill="currentColor"/></g>
- <g id="i3"><path d="M2 21V4h20v17m-17 0V9h14v12M2 9h20M8 16l4-4 4 4m-4-4v10"/></g>
- <g id="i4"><path d="M1.5 10 5 3.5h14l3.5 6.5a3.5 3.5 0 0 1-7 0 3.5 3.5 0 0 1-7 0 3.5 3.5 0 0 1-7 0ZM4 14v7h16v-7M8.5 10l1-6.5m6 6.5-1-6.5M4 17.5h16"/></g>
- <g id="i5"><path d="M2 10v5m4-8v11m4-15v18m4-13v9m4-12v14m4-9v5"/></g>
- <g id="i6"><path d="M1.5 21V6l10.5-4 10.5 4v15M2 8h20M2 21h20M6 11l-1 3m4-3 1 3m4-3-1 3m5-3 1 3M6 21v-3h12v3"/></g>
- <g id="i7"><path d="M2 11.5q2.5-3.6 5 0t5 0 5 0 5 0M2 16q2.5-3.6 5 0t5 0 5 0 5 0M2 20.5q2.5-3.6 5 0t5 0 5 0 5 0M7 7a5 5 0 0 1 10 0"/></g>
- <g id="spin"><path d="M7 8.5C3.7 9.3 1 10.7 1 12.6 1 15.6 6 17 12 17s11-1.4 11-4.4c0-1.9-2.7-3.3-6-4.1m-11-3L9 8.3l-2.5 3.4"/></g>
- <g id="touch"><path d="M8 13V5a1.8 1.8 0 0 1 3.6 0v6-2a1.7 1.7 0 0 1 3.4 0v2a1.65 1.65 0 0 1 3.3 0v2a1.6 1.6 0 0 1 3.2 0v3q0 3.3-3 6H10l-6-7q-1.8-3 1.6-2.7L8 14Zm-4-6a6 6 0 0 1 11.5-3"/></g>
-</defs>
-</svg>
-<noscript>Para explorar el mapa, abrí el enlace en un navegador con JavaScript activado.</noscript>
-<main id="scene" aria-label="Mapa interactivo de Encarnación Rock" aria-describedby="help">
- <div id="world" aria-hidden="true">
-  <div id="stage">
-   <img alt="" id="poster" src="Orbita/o0_000.webp" draggable="false">
-   <div id="orbit"></div>
-   <video id="live" muted playsinline webkit-playsinline disablepictureinpicture></video>
-   <video id="go" muted playsinline webkit-playsinline disablepictureinpicture></video>
-   <video id="back" muted playsinline webkit-playsinline disablepictureinpicture></video>
-  </div>
- </div>
- <div id="loading" role="status"><span></span>Preparando vuelo</div>
- <div id="pins"></div>
- <header>
-  <img id="brand" src="Marca/logo.png" alt="Encarnación Rock" draggable="false">
-  <div class="tools">
-   <button id="music" type="button" aria-label="Activar música" aria-pressed="false" title="Música del festival (M)"><span class="bars"><i></i><i></i><i></i><i></i><i></i></span></button>
-   <button id="expand" type="button" title="Pantalla completa (F)" aria-label="Pantalla completa"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></svg></button>
-  </div>
- </header>
- <div id="footer">
-  <div id="place">
-   <button id="return" aria-label="Volver al mapa" title="Volver al mapa (Esc)"><svg viewBox="0 0 24 24"><path d="M20 12H4m6.5-7L3.5 12l7 7"/></svg></button>
-   <div><div id="eyebrow">Encarnación, Paraguay</div><h1 id="zone">Costanera San José</h1></div>
-  </div>
-  <p id="help"><span id="act"><svg viewBox="0 0 24 24"><use href="#touch"/></svg><span id="tip">Tocá una púa para volar</span></span><span id="gesture"><svg viewBox="0 0 24 24"><use href="#spin"/></svg>Arrastrá para girar</span></p>
-  <div class="tools" id="lens">
-   <button id="reset" aria-label="Centrar la vista" title="Centrar la vista (0)">
-    <svg viewBox="-22 -22 44 44" id="dial"><circle r="19" stroke-width="2.8" stroke-dasharray="1 3.264" stroke-linecap="butt" opacity=".55"/><path d="M0-15 5 1 0-1-5 1Z" stroke="none" fill="#ff3927"/><path d="M0 15 5 2 0 0-5 2Z" stroke="none" fill="currentColor"/></svg>
-   </button>
-   <div class="zoom">
-    <button id="minus" aria-label="Alejar" title="Alejar (−)"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
-    <button id="plus" aria-label="Acercar" title="Acercar (+)"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
-   </div>
-  </div>
-  <div id="progress"></div>
- </div>
- <div id="notice" role="status" aria-live="polite"></div>
-</main>
-<audio id="a" loop preload="none"></audio>
-<audio id="b" loop preload="none"></audio>
-</body>
-</html>
-
-
+<body style="color:#f2ece0;background:#080810;text-align:center;font:18px system-ui;padding:18vh 12px">
+<a style="color:inherit" href="./3d/"><img style="display:block;width:230px;max-width:75%;margin:0 auto 32px" src="./3d/assets/logo.png" alt="Encarnación Rock">Abrir el festival en 3D</a>
+</body></html>

@@ -8,14 +8,14 @@
 <meta name="description" content="Volá por los escenarios, la feria y la Costanera de Encarnación Rock junto al Paraná. Una simulación interactiva con cámara libre, luces y fuegos artificiales.">
 <meta property="og:title" content="Encarnación Rock · Festival en 3D">
 <meta property="og:description" content="Tocá las púas para volar a cada sector de la Costanera San José y recorré el concierto en tiempo real.">
-<meta property="og:image" content="https://degs03.github.io/encarnacion-rock/3d/festival.jpg">
+<meta property="og:image" content="https://degs03.github.io/encarnacion-rock/3d/festival.jpg?v=53">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta property="og:image:alt" content="Vista aérea del festival con nueve púas para visitar los sectores de Encarnación Rock">
 <meta property="og:url" content="https://degs03.github.io/encarnacion-rock/3d/">
 <link rel="icon" href="./assets/pua.svg" type="image/svg+xml">
 <link rel="preload" href="./assets/Archivo-Bold.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="./style.css?v=50">
+<link rel="stylesheet" href="./style.css?v=53">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -51,9 +51,11 @@
 </defs>
 </svg>
 <main id="scene">
+<div id="surface">
 <canvas id="view" aria-label="Concierto en 3D en la Costanera San José" tabindex="0"></canvas>
 <div id="edges"></div>
 <div id="pins" role="group" aria-label="Volá a un sector del festival"></div>
+</div>
 <header>
 <img class="brand" draggable="false" src="./assets/logo.png" alt="Encarnación Rock">
 <nav aria-label="Opciones">
@@ -79,7 +81,7 @@
 <dialog id="help"><form method="dialog"><button aria-label="Cerrar" title="Cerrar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form>
 <div class="location"><span></span>Encarnación Rock</div><h2>Cámara libre</h2>
 <dl>
-<dt>Explorar</dt><dd>Tocá una púa roja para volar a ese sector y «Mapa» para volver.</dd>
+<dt>Explorar</dt><dd>Tocá una púa para volar y «Mapa» para volver. Cuando girás el mapa, los nombres se ocultan hasta que te detenés.</dd>
 <dt>Girar</dt><dd>Arrastrá con un dedo o con el mouse.</dd>
 <dt>Moverte</dt><dd>Deslizá dos dedos juntos o arrastrá con el botón derecho.</dd>
 <dt>Acercarte</dt><dd>Separá dos dedos o usá la rueda del mouse.</dd>
@@ -99,7 +101,5 @@
 </div></div>
 <noscript>Necesitás JavaScript para explorar el escenario.</noscript>
 </main>
-<script src="./show.js?v=50" defer onerror="document.getElementById('message').textContent='No se pudo cargar la escena';document.getElementById('retry').hidden=false"></script>
+<script src="./show.js?v=53" defer onerror="document.getElementById('message').textContent='No se pudo cargar la escena';document.getElementById('retry').hidden=false"></script>
 </body></html>
-
-
